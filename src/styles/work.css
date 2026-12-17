@@ -1,0 +1,20 @@
+.plans {
+  margin-top: 52px;
+  gap: 4vw;
+}
+.plans article {
+  border-top: 1px solid var(--line);
+  padding-top: 26px;
+}
+.plans h3 {
+  font-size: clamp(2rem, 2.8vw, 3.5rem);
+}
+.plans h4 {
+  margin: 20px 0 8px;
+  font-size: 1.18rem;
+  letter-spacing: -0.028em;
+  font-weight: 650;
+}
+.plans p {
+  margin-bottom: 32px;
+}

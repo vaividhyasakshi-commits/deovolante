@@ -1,0 +1,39 @@
+.services {
+  background: var(--paper);
+}
+.services .split,
+.contact .split {
+  align-items: start;
+  grid-template-columns: 0.84fr 1.16fr;
+}
+.services .button {
+  margin-top: 32px;
+}
+.accordion {
+  border-top: 1px solid var(--line);
+}
+.accordion > div {
+  border-bottom: 1px solid var(--line);
+}
+.accordion button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 23px 0;
+  letter-spacing: inherit;
+  text-align: left;
+  gap: 16px;
+}
+.accordion button svg {
+  transition: transform 0.2s;
+}
+.accordion button[aria-expanded='true'] svg {
+  transform: rotate(45deg);
+  color: #bd4325;
+}
+.accordion p {
+  padding-bottom: 24px;
+  font-size: 1.0625rem;
+  max-width: 58ch;
+}

@@ -1,0 +1,64 @@
+.platforms {
+  background: var(--paper);
+  border-bottom: 1px solid #153e3012;
+}
+.platform-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: clamp(108px, 8.9vw, 152px);
+  color: #233936;
+  font-size: clamp(1.14rem, 1.7vw, 1.95rem);
+}
+.platform-list span {
+  display: flex;
+  align-items: center;
+  font-weight: 590;
+  letter-spacing: -0.055em;
+  gap: 0.29em;
+  white-space: nowrap;
+}
+.platform-list svg {
+  height: 1.17em;
+  width: 1.17em;
+}
+.platform-list .meta {
+  font-size: 1.24em;
+  gap: 0.12em;
+}
+.meta svg {
+  width: 1.38em;
+  height: 1.38em;
+}
+.platform-list .linkedin,
+.platform-list .tiktok {
+  font-weight: 850;
+  font-size: 1.1em;
+  gap: 0.06em;
+}
+.linkedin b {
+  background: #233936;
+  color: var(--paper);
+  font-size: 0.89em;
+  padding: 0.015em 0.09em 0.05em;
+  border-radius: 0.1em;
+  margin-top: 0.07em;
+  line-height: 1;
+}
+.platform-list .tiktok {
+  gap: 0.13em;
+}
+.platform-list .youtube {
+  gap: 0.14em;
+}
+.youtube svg {
+  width: 1.53em;
+  height: 1.53em;
+}
+.youtube b {
+  font-size: 1.2em;
+  letter-spacing: -0.075em;
+  transform: scaleX(0.8);
+  transform-origin: left;
+  margin-right: -0.78em;
+}

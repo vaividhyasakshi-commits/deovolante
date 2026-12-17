@@ -1,0 +1,112 @@
+.contact .section-heading em {
+  display: block;
+}
+.contact p {
+  max-width: 35ch;
+}
+.direct {
+  margin-top: 38px;
+  display: grid;
+  gap: 16px;
+}
+.direct a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 1.12rem;
+  width: fit-content;
+}
+.direct a:hover {
+  color: var(--coral);
+}
+.direct svg {
+  color: var(--coral);
+  width: 20px;
+}
+fieldset,
+.extra {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+label {
+  font-size: 0.94rem;
+  font-weight: 540;
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+input,
+select,
+textarea {
+  background: #ffffff0b;
+  border: 1px solid #ffffff50;
+  border-radius: 9px;
+  padding: 13px;
+  color: #fff;
+  min-width: 0;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 400;
+}
+textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+textarea::placeholder {
+  color: #b3c4c0;
+}
+select {
+  appearance: none;
+  padding-right: 36px;
+  text-overflow: ellipsis;
+}
+select option {
+  color: var(--forest);
+  background: white;
+}
+.select {
+  position: relative;
+  min-width: 0;
+}
+.select svg {
+  position: absolute;
+  right: 12px;
+  top: calc(50% - 8px);
+  pointer-events: none;
+}
+.full {
+  grid-column: 1/-1;
+}
+.details-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.94rem;
+  justify-self: start;
+  color: #e7efeb;
+}
+.form-bottom small {
+  max-width: 26ch;
+  line-height: 1.5;
+  color: var(--grey);
+  font-size: 0.875rem;
+}
+.trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  opacity: 0;
+}
+.notice {
+  margin-top: 18px;
+}
+.notice svg {
+  display: inline;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.plan-choice {
+  border-left: 2px solid var(--coral);
+  padding: 6px 10px;
+}

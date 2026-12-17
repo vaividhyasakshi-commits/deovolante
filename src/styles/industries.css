@@ -1,0 +1,52 @@
+.section-title {
+  align-items: flex-end;
+  margin-bottom: 42px;
+}
+.section-title .section-heading,
+.approach .section-heading,
+.work .section-heading {
+  margin-bottom: 0;
+}
+.controls button {
+  border-radius: 50%;
+  height: 48px;
+  width: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #94a39d;
+  transition: 0.2s;
+}
+.controls button:hover {
+  background: var(--forest);
+  color: white;
+}
+.sectors article:nth-child(n + 4) {
+  display: none;
+}
+.sectors .photo {
+  aspect-ratio: 1.42;
+}
+.sectors .photo img {
+  transition: transform 0.6s;
+}
+.sectors article:hover img {
+  transform: scale(1.04);
+}
+.sectors h3 {
+  margin: 25px 0 12px;
+}
+.sectors p,
+.plans p {
+  font-size: 1.05rem;
+  margin-bottom: 22px;
+}
+.sectors a:hover {
+  color: #aa391d;
+}
+
+.sectors.all-sectors {
+  row-gap: 44px;
+}
+.sectors.all-sectors article:nth-child(n) {
+  display: flex;
+}

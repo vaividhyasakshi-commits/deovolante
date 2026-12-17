@@ -1,0 +1,28 @@
+.about .photo {
+  height: 100%;
+  min-height: 440px;
+  max-height: 580px;
+}
+.about .photo img {
+  object-position: 57% center;
+}
+.about .section-heading {
+  max-width: 12em;
+}
+.checks {
+  padding: 0;
+  list-style: none;
+  margin: 30px 0 0;
+  display: grid;
+  gap: 13px;
+}
+.checks li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 560;
+  line-height: 1.5;
+}
+.checks svg {
+  color: #cb4927;
+}

@@ -1,0 +1,11 @@
+footer .wrap {
+  border-top: 1px solid var(--line);
+  padding-block: 42px;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 0.94rem;
+}
+footer small {
+  font-size: 0.875rem;
+  color: var(--grey);
+}

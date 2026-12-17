@@ -1,0 +1,36 @@
+.stages {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 58px 0 46px;
+}
+.stages button {
+  display: grid;
+  gap: 7px;
+  border-bottom: 2px solid var(--line);
+  text-align: left;
+  padding: 0 0 20px;
+  font-size: clamp(1.4rem, 2vw, 2.125rem);
+  letter-spacing: -0.035em;
+  font-weight: 550;
+}
+.stages span {
+  font-size: 0.925rem;
+  letter-spacing: 0;
+  color: var(--grey);
+  font-weight: 460;
+}
+.stages button[aria-pressed='true'] {
+  border-color: var(--coral);
+  color: var(--coral);
+}
+.stages button:hover {
+  border-color: white;
+}
+.stage-content h3 {
+  margin-bottom: 20px;
+  font-size: clamp(1.75rem, 2.6vw, 3rem);
+  max-width: 20ch;
+}
+.stage-content .photo {
+  aspect-ratio: 2;
+}
